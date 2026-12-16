@@ -22,6 +22,7 @@ Currently developing my technical skills and seeking a Software Engineering Degr
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
+![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 ![REST APIs](https://img.shields.io/badge/REST_APIs-005571?style=for-the-badge)
 
@@ -35,9 +36,11 @@ An AI-powered WordPress plugin designed to improve website accessibility by gene
 
 **Technologies:** PHP, JavaScript, WordPress and Anthropic API.
 
-#### CRM to MailerLite Integration — Upcoming
+#### [CRM ↔ MailerLite Sync](https://github.com/mohsinchughtai414-coder/crm-mailerlite-sync)
 
-A planned script to automate contact synchronisation between a CRM system and MailerLite using REST APIs.
+A Cloudflare Worker that keeps a membership CRM and MailerLite in step: new signups, name and email changes and unsubscribes. Writes are off until switched on, and uncertain cases go to a review list instead of being retried, which prevents duplicate contacts.
+
+**Technologies:** JavaScript, Cloudflare Workers and D1, REST APIs, webhooks.
 
 ---
 
