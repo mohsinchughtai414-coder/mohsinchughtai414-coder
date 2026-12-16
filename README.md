@@ -38,9 +38,14 @@ An AI-powered WordPress plugin designed to improve website accessibility by gene
 
 #### [CRM ↔ MailerLite Sync](https://github.com/mohsinchughtai414-coder/crm-mailerlite-sync)
 
-A Cloudflare Worker that keeps a membership CRM and MailerLite in step: new signups, name and email changes and unsubscribes. Writes are off until switched on, and uncertain cases go to a review list instead of being retried, which prevents duplicate contacts.
+A Cloudflare Worker that keeps a membership CRM and MailerLite in step, built during my industry placement and used with a real CRM.
 
-**Technologies:** JavaScript, Cloudflare Workers and D1, REST APIs, webhooks.
+- Syncs new signups, name and email changes and unsubscribes between the two systems.
+- Safe by design: nothing is written until switched on, every write is recorded and checked afterwards, and uncertain cases go to a review list instead of being retried.
+- Found and fixed a real bug where simultaneous webhooks created duplicate CRM contacts, and cleaned up the affected records.
+- 90 automated tests, written before the fix; published as an open-source starter (MIT) with deployment docs.
+
+**Technologies:** JavaScript, Cloudflare Workers and D1 (SQLite), REST APIs, webhooks, automated testing.
 
 ---
 
