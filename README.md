@@ -43,7 +43,7 @@ A Cloudflare Worker that keeps a membership CRM and MailerLite in step, built du
 - Syncs new signups, name and email changes and unsubscribes between the two systems.
 - Safe by design: nothing is written until switched on, every write is recorded and checked afterwards, and uncertain cases go to a review list instead of being retried.
 - Found and fixed a real bug where simultaneous webhooks created duplicate CRM contacts, and cleaned up the affected records.
-- 90 automated tests, written before the fix; published as an open-source starter (MIT) with deployment docs.
+- 90 automated tests, including ones that reproduce the duplicate bug; published as an open-source starter (MIT) with deployment docs.
 
 **Technologies:** JavaScript, Cloudflare Workers and D1 (SQLite), REST APIs, webhooks, automated testing.
 
